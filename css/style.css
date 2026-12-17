@@ -22,7 +22,7 @@ body {
     width: 100px;
 }
 .logo{
-    background-image: url("..image/logo.png");
+    background-image: url("../image/logo.png");
      height: 50px;
     width: 100%;
     background-size: cover;
