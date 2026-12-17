@@ -150,7 +150,7 @@ body {
      
 } */
  .hero-section {
-    background-image: url("/image/hero.jpg");
+    background-image: url("image/hero.jpg");
     width: 100%;
     aspect-ratio: 16 / 5;
     background-size: contain;
